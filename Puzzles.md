@@ -1,6 +1,6 @@
 Here is a detailed guide on how to implement each of the puzzles the project comes with into your game!
 
-## -Power Poles-
+## Power Poles
 Power pillars are one of the most common puzzles in Poppy Playtime. To add them to your level, instance the _"power_pole"_ scene.
 
 https://github.com/user-attachments/assets/77af0d38-cb92-4d4e-8723-feacb9e18fb4
